@@ -13,8 +13,8 @@ try:
     # --- Login ---
     username_input = driver.find_element(By.ID, "ion-input-0")
     password_input = driver.find_element(By.ID, "ion-input-1")
-    username_input.send_keys("zard")
-    password_input.send_keys("zrdtol")
+    username_input.send_keys("  ")
+    password_input.send_keys("  ")
 
     login_button = driver.find_element(By.CLASS_NAME, "login-button")
     driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", login_button)
@@ -79,8 +79,8 @@ try:
     driver.get("https://pbsi-score-system.firebaseapp.com/login")
     time.sleep(1)
 
-    driver.find_element(By.ID, "ion-input-0").send_keys("zard")
-    driver.find_element(By.ID, "ion-input-1").send_keys("zrdtol")
+    driver.find_element(By.ID, "ion-input-0").send_keys("  ")
+    driver.find_element(By.ID, "ion-input-1").send_keys("  ")
 
     login_button = driver.find_element(By.CLASS_NAME, "login-button")
     driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", login_button)

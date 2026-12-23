@@ -13,8 +13,8 @@ try:
 
     username_input = driver.find_element(By.ID, "ion-input-0")
     password_input = driver.find_element(By.ID, "ion-input-1")
-    username_input.send_keys("zard")
-    password_input.send_keys("zrdtol")
+    username_input.send_keys("")
+    password_input.send_keys("")
 
     login_button = driver.find_element(By.CLASS_NAME, "login-button")
     driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", login_button)
@@ -88,8 +88,8 @@ try:
 
     username_input = driver.find_element(By.ID, "ion-input-0")
     password_input = driver.find_element(By.ID, "ion-input-1")
-    username_input.send_keys("zard")
-    password_input.send_keys("zrdtol")
+    username_input.send_keys(" ")
+    password_input.send_keys(" ")
 
     login_button = driver.find_element(By.CLASS_NAME, "login-button")
     driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", login_button)
